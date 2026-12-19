@@ -10,7 +10,11 @@ Repositori ini dibuat sebagai **Tugas 2 (Enrichment for Deep Learning Classes)**
 4. **Interpretasi hasil** setelah sel-sel penting, termasuk penjelasan bila hasil berbeda dari buku.
 5. **Kesimpulan bab** di akhir notebook.
 
-Disusun oleh: [SatrioArjunaPutra](https://github.com/SatrioArjunaPutra)
+| | |
+|---|---|
+| **Nama** | Satrio ArjunaPutra |
+| **NIM** | 101032330178 |
+| **GitHub** | [SatrioArjunaPutra](https://github.com/SatrioArjunaPutra) |
 
 ---
 
