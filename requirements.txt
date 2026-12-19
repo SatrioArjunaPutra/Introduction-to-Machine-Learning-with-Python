@@ -1,0 +1,14 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.8
+scikit-learn>=1.4
+mglearn>=0.2.0
+joblib
+imageio
+jupyter
+ipykernel
+# Bab 7 (stemming & lemmatization); setelah install jalankan:
+#   python -m spacy download en_core_web_sm
+nltk
+spacy>=3.0

@@ -1,0 +1,11 @@
+# Dataset yang diunduh otomatis (IMDb ~80 MB, terlalu besar untuk git)
+data/
+# Cache joblib yang dibuat mglearn
+cache/
+# File sementara
+*.dot
+tmp.png
+.ipynb_checkpoints/
+__pycache__/
+venv/
+.venv/
